@@ -1,0 +1,25 @@
+
+# Конфиги и переменные окружения
+.env
+.env.*
+*.cfg
+*.conf
+*.config
+*.ini
+config.json
+config.yaml
+config.yml
+settings.json
+secrets.*
+
+# Ключи и сертификаты
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
